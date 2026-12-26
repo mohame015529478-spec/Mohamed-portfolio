@@ -1,0 +1,24 @@
+{
+  "name": "university-admission-split-project",
+  "version": "1.1.0",
+  "private": true,
+  "description": "University Admission System separated into web and test folders; local JSON storage only",
+  "main": "web/server.js",
+  "scripts": {
+    "start": "node web/server.js",
+    "test": "jest --runInBand --testPathIgnorePatterns=test/defect.test.js",
+    "test:unit": "jest test/validation.test.js --runInBand",
+    "test:integration": "jest test/integration.test.js --runInBand",
+    "test:system": "jest test/system.test.js --runInBand",
+    "test:defect": "jest test/defect.test.js --runInBand"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}

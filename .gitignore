@@ -1,0 +1,5 @@
+node_modules/
+web/data.json
+web/data.json.tmp
+test/.*-test-data.json
+test/.*-test-data.json.tmp
